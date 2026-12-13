@@ -37,7 +37,7 @@ scikit-image
 tensorflow==2.17.0
 tiled==0.1.0b6
 tqdm==4.66.5
-Werkzeug==3.0.3
+Werkzeug==3.1.9
 xarray==2024.7.0
 zeroconf==0.132.2
 sphinx>=7.1.0
