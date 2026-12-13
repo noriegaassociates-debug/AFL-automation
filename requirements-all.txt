@@ -23,7 +23,7 @@ pyparsing==3.1.2
 pyserial==3.5
 certif-pyspec<1.2
 pytest
-Requests==2.32.3
+Requests==2.33.0
 sans==1.2.3
 sasdata
 sasmodels
