@@ -39,7 +39,7 @@ tiled==0.1.0b6
 tqdm==4.66.5
 Werkzeug==3.0.3
 xarray==2024.7.0
-zeroconf==0.132.2
+zeroconf==0.149.16
 sphinx>=7.1.0
 sphinx-rtd-theme>=2.0.0
 sphinx-autodoc-typehints>=1.25.2
