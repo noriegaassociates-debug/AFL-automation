@@ -6,7 +6,7 @@ matplotlib
 seaborn
 pint
 periodictable
-flask<2.3
+flask<3.2
 flask-jwt-extended >=4.0
 bokeh
 pillow
