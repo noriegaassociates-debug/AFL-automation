@@ -15,7 +15,7 @@ opentrons==7.5.0
 pandas==2.2.2
 paramiko==3.4.0
 periodictable==1.7.1
-Pillow==10.4.0
+Pillow==12.3.0
 Pint==0.24.3
 plotly==5.23.0
 pyFAI==2024.5.0
